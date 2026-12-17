@@ -1,0 +1,1577 @@
+/* Palette Chic Rose harmonisée : crème rosé, blush poudré, rose framboise chic, rose satin et prune profond */
+:root {
+  --fond-creme-rose: #FDF8FA;
+  --fond-blush: #F6EBF0;
+  --bordure-rose: #EAD3DC;
+  --rose-chic: #9E3B5A;
+  --rose-fonce: #7D2944;
+  --rose-satin: #D88FA3;
+  --rose-clair: #F2BAC9;
+  --prune-profond: #2E1824;
+  --texte-secondaire: #5E424E;
+  --blanc: #FFFFFF;
+  --ombre-chic: 0 14px 34px rgba(158, 59, 90, 0.09);
+}
+
+/* Réglages de base */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  background-color: var(--fond-creme-rose);
+  color: var(--prune-profond);
+  line-height: 1.7;
+}
+
+/* --- En-tête & Navigation --- */
+.entete {
+  background-color: rgba(253, 248, 250, 0.96);
+  backdrop-filter: blur(8px);
+  border-bottom: 1px solid var(--bordure-rose);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.navigation {
+  max-width: 1140px;
+  margin: 0 auto;
+  padding: 16px 24px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  text-decoration: none;
+  color: var(--prune-profond);
+}
+
+.logo-monogramme {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, var(--rose-chic) 0%, var(--rose-fonce) 100%);
+  color: var(--blanc);
+  border: 1.5px solid var(--rose-clair);
+  font-family: Georgia, serif;
+  font-weight: bold;
+  font-size: 0.95rem;
+}
+
+.logo-nom {
+  font-family: Georgia, serif;
+  font-size: 1.08rem;
+  font-weight: bold;
+  letter-spacing: 0.4px;
+}
+
+.liens-menu {
+  list-style: none;
+  display: flex;
+  gap: 30px;
+}
+
+.liens-menu a {
+  text-decoration: none;
+  color: var(--texte-secondaire);
+  font-weight: 600;
+  font-size: 0.95rem;
+  padding-bottom: 4px;
+  border-bottom: 2px solid transparent;
+  transition: color 0.25s ease, border-color 0.25s ease;
+}
+
+.liens-menu a:hover,
+.liens-menu a.lien-actif {
+  color: var(--rose-chic);
+  border-bottom-color: var(--rose-satin);
+}
+
+.bouton-menu {
+  display: none;
+  background: none;
+  border: none;
+  font-size: 1.6rem;
+  color: var(--prune-profond);
+  cursor: pointer;
+}
+
+/* --- Section Accueil --- */
+.accueil {
+  max-width: 1140px;
+  margin: 0 auto;
+  padding: 58px 24px 52px;
+}
+
+.conteneur-accueil {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 56px;
+}
+
+.accueil-texte {
+  flex: 1.3;
+}
+
+.etiquette-marque {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background-color: var(--prune-profond);
+  color: var(--fond-creme-rose);
+  padding: 7px 16px;
+  border-radius: 30px;
+  font-size: 0.86rem;
+  font-weight: 600;
+  margin-bottom: 20px;
+  border: 1px solid var(--rose-satin);
+}
+
+.point-statut {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background-color: var(--rose-clair);
+}
+
+.accueil-texte h1 {
+  font-family: Georgia, serif;
+  font-size: 2.8rem;
+  line-height: 1.15;
+  color: var(--prune-profond);
+  margin-bottom: 14px;
+}
+
+.metier {
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: var(--rose-chic);
+  margin-bottom: 18px;
+}
+
+.piliers-marque {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 22px;
+}
+
+.piliers-marque span {
+  font-size: 0.84rem;
+  font-weight: 600;
+  color: var(--rose-fonce);
+  background-color: var(--blanc);
+  border: 1px solid var(--bordure-rose);
+  padding: 5px 12px;
+  border-radius: 20px;
+}
+
+.accroche {
+  font-size: 1rem;
+  color: var(--texte-secondaire);
+  margin-bottom: 30px;
+}
+
+.accueil-boutons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+}
+
+.bouton {
+  display: inline-block;
+  background: linear-gradient(135deg, var(--rose-chic) 0%, var(--rose-fonce) 100%);
+  color: var(--blanc);
+  padding: 13px 26px;
+  border-radius: 10px;
+  text-decoration: none;
+  font-weight: 600;
+  border: 1.5px solid var(--rose-chic);
+  font-size: 0.98rem;
+  cursor: pointer;
+  transition: transform 0.2s ease, box-shadow 0.25s ease, filter 0.25s ease;
+}
+
+.bouton:hover {
+  filter: brightness(1.06);
+  box-shadow: 0 8px 20px rgba(158, 59, 90, 0.25);
+  transform: translateY(-2px);
+}
+
+.bouton-secondaire {
+  background: transparent;
+  color: var(--prune-profond);
+  border: 1.5px solid var(--rose-chic);
+}
+
+.bouton-secondaire:hover {
+  background-color: var(--rose-chic);
+  color: var(--blanc);
+  border-color: var(--rose-chic);
+}
+
+/* Cadre photo éditorial chic rose */
+.accueil-image {
+  flex: 0.9;
+  display: flex;
+  justify-content: center;
+}
+
+.cadre-photo {
+  position: relative;
+  width: 100%;
+  max-width: 350px;
+  padding: 12px;
+  background-color: var(--blanc);
+  border-radius: 26px;
+  border: 1.5px solid var(--rose-satin);
+  box-shadow: var(--ombre-chic);
+}
+
+.cadre-photo img {
+  width: 100%;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+  object-position: center 8%;
+  border-radius: 18px;
+  display: block;
+}
+
+.badge-photo {
+  margin-top: 12px;
+  padding: 12px 14px;
+  background: linear-gradient(135deg, var(--prune-profond) 0%, var(--rose-fonce) 100%);
+  border-radius: 14px;
+  text-align: center;
+}
+
+.badge-photo strong {
+  display: block;
+  font-family: Georgia, serif;
+  font-size: 0.96rem;
+  color: var(--blanc);
+}
+
+.badge-photo span {
+  font-size: 0.82rem;
+  color: var(--rose-clair);
+  font-weight: 600;
+}
+
+/* Bandeau des 4 univers en prune profond & rose satin */
+.bandeau-univers {
+  margin-top: 56px;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+  padding: 28px;
+  background: linear-gradient(135deg, var(--prune-profond) 0%, #4A1C30 100%);
+  border-radius: 18px;
+  border: 1px solid var(--rose-satin);
+  box-shadow: var(--ombre-chic);
+}
+
+.univers-item {
+  padding-right: 14px;
+  border-right: 1px solid rgba(242, 186, 201, 0.25);
+}
+
+.univers-item:last-child {
+  border-right: none;
+  padding-right: 0;
+}
+
+.univers-numero {
+  display: block;
+  font-family: Georgia, serif;
+  font-size: 0.95rem;
+  font-weight: bold;
+  color: var(--rose-clair);
+  margin-bottom: 4px;
+}
+
+.univers-item strong {
+  display: block;
+  font-size: 0.98rem;
+  color: var(--blanc);
+  margin-bottom: 4px;
+}
+
+.univers-item p {
+  font-size: 0.86rem;
+  color: var(--fond-blush);
+  line-height: 1.5;
+}
+
+/* --- Styles généraux des sections --- */
+.section {
+  padding: 84px 24px;
+}
+
+.section-nude {
+  background-color: var(--fond-blush);
+}
+
+.conteneur-section {
+  max-width: 1140px;
+  margin: 0 auto;
+}
+
+.entete-section {
+  max-width: 780px;
+  margin-bottom: 40px;
+}
+
+.surtitre {
+  color: var(--rose-chic);
+  font-weight: 700;
+  font-size: 0.85rem;
+  text-transform: uppercase;
+  letter-spacing: 1.6px;
+  margin-bottom: 8px;
+}
+
+.titre-section {
+  font-family: Georgia, serif;
+  font-size: 2.25rem;
+  color: var(--prune-profond);
+  margin-bottom: 14px;
+}
+
+.intro-section {
+  color: var(--texte-secondaire);
+  font-size: 1.02rem;
+}
+
+.sous-titre-section {
+  font-family: Georgia, serif;
+  font-size: 1.55rem;
+  color: var(--prune-profond);
+  margin: 52px 0 12px;
+}
+
+.sous-intro {
+  color: var(--texte-secondaire);
+  font-size: 0.96rem;
+  margin-bottom: 24px;
+}
+
+/* Apparition douce des sections */
+.section-animee {
+  opacity: 0;
+  transform: translateY(20px);
+  transition: opacity 0.6s ease, transform 0.6s ease;
+}
+
+.section-animee.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Grilles */
+.grille-deux-colonnes {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 28px;
+}
+
+.grille-trois-colonnes {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+
+.carte {
+  background-color: var(--blanc);
+  padding: 30px;
+  border-radius: 18px;
+  border: 1px solid var(--bordure-rose);
+  box-shadow: var(--ombre-chic);
+}
+
+.entete-carte {
+  margin-bottom: 22px;
+}
+
+.icone-titre {
+  display: inline-block;
+  font-size: 0.78rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: var(--blanc);
+  background-color: var(--rose-chic);
+  padding: 4px 12px;
+  border-radius: 20px;
+  margin-bottom: 8px;
+}
+
+.carte h3 {
+  font-family: Georgia, serif;
+  font-size: 1.32rem;
+  color: var(--prune-profond);
+}
+
+/* Emplacements photos et galeries multi-images */
+.cadre-media {
+  position: relative;
+  border-radius: 14px;
+  overflow: hidden;
+  border: 1.5px solid var(--rose-satin);
+  background-color: var(--fond-creme-rose);
+}
+
+.cadre-media img {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 4 / 5;
+  max-height: 460px;
+  object-fit: cover;
+  object-position: center 15%;
+  display: block;
+}
+
+.media-carte {
+  margin-bottom: 16px;
+}
+
+.grille-media-double {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px;
+}
+
+.grille-media-triple {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+}
+
+.illustration-labo-grille {
+  margin-bottom: 22px;
+}
+
+.media-laureat {
+  margin-bottom: 18px;
+}
+
+.media-laureat .cadre-media {
+  border-color: var(--rose-clair);
+}
+
+.placeholder-media {
+  display: none;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 18px 12px;
+  background-color: var(--fond-creme-rose);
+  border: 1.5px dashed var(--rose-satin);
+  border-radius: 12px;
+  min-height: 170px;
+}
+
+.placeholder-portrait {
+  min-height: 360px;
+  border-radius: 18px;
+}
+
+.placeholder-labo {
+  min-height: 210px;
+}
+
+.placeholder-certificat {
+  min-height: 145px;
+}
+
+.placeholder-aventure {
+  min-height: 185px;
+}
+
+.placeholder-media span {
+  font-family: Georgia, serif;
+  font-weight: bold;
+  font-size: 0.92rem;
+  color: var(--rose-chic);
+  margin-bottom: 4px;
+}
+
+.placeholder-media small {
+  font-size: 0.76rem;
+  color: var(--texte-secondaire);
+  word-break: break-all;
+}
+
+/* Frise chronologique */
+.frise-chronologique {
+  list-style: none;
+  border-left: 2px solid var(--rose-satin);
+  padding-left: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.frise-chronologique li {
+  position: relative;
+}
+
+.frise-chronologique li::before {
+  content: "";
+  position: absolute;
+  left: -26px;
+  top: 6px;
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background-color: var(--rose-chic);
+  border: 2px solid var(--blanc);
+}
+
+.date-frise {
+  display: inline-block;
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: var(--rose-chic);
+  margin-bottom: 2px;
+}
+
+.frise-chronologique strong {
+  display: block;
+  color: var(--prune-profond);
+  font-size: 0.98rem;
+  margin-bottom: 4px;
+}
+
+.frise-chronologique p {
+  color: var(--texte-secondaire);
+  font-size: 0.92rem;
+  line-height: 1.6;
+}
+
+/* Tags de compétences */
+.carte-competence {
+  border-top: 3px solid var(--rose-chic);
+}
+
+.carte-competence h4 {
+  font-family: Georgia, serif;
+  font-size: 1.15rem;
+  color: var(--prune-profond);
+  margin-bottom: 16px;
+}
+
+.liste-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.liste-tags span {
+  font-size: 0.86rem;
+  color: var(--prune-profond);
+  background-color: var(--fond-creme-rose);
+  border: 1px solid var(--bordure-rose);
+  padding: 6px 12px;
+  border-radius: 20px;
+}
+
+/* Certificats en format horizontal soigné + badges d'accréditation */
+.carte-certificat {
+  padding: 20px;
+  display: grid;
+  grid-template-columns: 165px 1fr;
+  gap: 18px;
+  align-items: center;
+}
+
+.contenu-certificat .titre-media {
+  margin-top: 0;
+}
+
+.grille-certificats-badges {
+  margin-top: 24px;
+}
+
+.carte-certificat-badge {
+  padding: 24px;
+  border-top: 3px solid var(--rose-chic);
+  background: linear-gradient(135deg, #FFFFFF 0%, #FAEEF3 100%);
+}
+
+.sceau-certificat {
+  display: inline-block;
+  font-size: 0.78rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: var(--blanc);
+  background-color: var(--rose-chic);
+  padding: 4px 12px;
+  border-radius: 20px;
+  margin-bottom: 10px;
+}
+
+/* Aventures & Terrain */
+.carte-terrain {
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+}
+
+.carte-aventure {
+  padding: 22px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.badge-aventure {
+  display: inline-block;
+  font-size: 0.78rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: var(--rose-chic);
+  background-color: var(--fond-blush);
+  padding: 4px 12px;
+  border-radius: 20px;
+  margin-bottom: 8px;
+}
+
+.aventure-contenu h4 {
+  font-family: Georgia, serif;
+  font-size: 1.2rem;
+  color: var(--prune-profond);
+  margin-bottom: 8px;
+}
+
+.aventure-contenu p {
+  font-size: 0.93rem;
+  color: var(--texte-secondaire);
+  line-height: 1.6;
+}
+
+.titre-media {
+  font-family: Georgia, serif;
+  font-size: 1.04rem;
+  color: var(--prune-profond);
+  margin: 14px 0 8px;
+  line-height: 1.35;
+}
+
+.description-media {
+  font-size: 0.9rem;
+  color: var(--texte-secondaire);
+  line-height: 1.55;
+}
+
+/* --- Section Projets & Filtres --- */
+.filtres-projets {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 32px;
+}
+
+.bouton-filtre {
+  background-color: var(--blanc);
+  color: var(--prune-profond);
+  border: 1px solid var(--bordure-rose);
+  padding: 9px 18px;
+  border-radius: 30px;
+  font-size: 0.92rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
+
+.bouton-filtre:hover,
+.bouton-filtre.actif {
+  background-color: var(--rose-chic);
+  color: var(--blanc);
+  border-color: var(--rose-chic);
+}
+
+.grille-projets {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 26px;
+}
+
+.carte-projet {
+  background-color: var(--blanc);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.carte-projet:hover {
+  transform: translateY(-4px);
+}
+
+.carte-projet.cache {
+  display: none;
+}
+
+/* Cartes larges (OriLing, Benin Legal Summit & Modèle Photo) */
+.projet-vedette {
+  grid-column: 1 / -1;
+  background: linear-gradient(135deg, #FFFFFF 0%, #FAEEF3 100%);
+  border: 1.5px solid var(--rose-satin);
+  border-left: 5px solid var(--rose-chic);
+}
+
+.oriling-contenu {
+  display: grid;
+  grid-template-columns: 320px 1fr;
+  gap: 28px;
+  align-items: center;
+}
+
+.oriling-visuel {
+  border-radius: 14px;
+  overflow: hidden;
+  border: 1.5px solid var(--rose-satin);
+  background-color: var(--blanc);
+}
+
+/* Carte Lauréate OpenLabs / NIIT Ghana 2021 mise en lumière */
+.projet-laureat {
+  grid-column: 1 / -1;
+  background: linear-gradient(135deg, var(--prune-profond) 0%, #6D2240 100%);
+  border: 1.5px solid var(--rose-clair);
+  border-left: 6px solid var(--rose-clair);
+  color: var(--fond-creme-rose);
+}
+
+.projet-laureat h3 {
+  color: var(--blanc);
+  font-size: 1.4rem;
+  margin-bottom: 16px;
+}
+
+.projet-laureat p {
+  color: var(--fond-blush);
+}
+
+.projet-laureat .projet-bas {
+  border-top-color: rgba(242, 186, 201, 0.3);
+}
+
+.projet-laureat .detail-projet {
+  color: var(--rose-clair);
+}
+
+.badge-laureat {
+  background-color: var(--rose-clair);
+  color: var(--prune-profond);
+  padding: 5px 14px;
+  border-radius: 20px;
+  font-size: 0.82rem;
+  font-weight: 700;
+}
+
+/* Carte Crystal Language Institute mise en valeur */
+.carte-mise-en-avant {
+  background: linear-gradient(135deg, #FFFFFF 0%, #FBF0F5 100%);
+  border: 1.5px solid var(--rose-satin);
+  border-top: 4px solid var(--rose-chic);
+}
+
+.projet-haut {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 14px;
+}
+
+.numero-projet {
+  font-family: Georgia, serif;
+  font-size: 1.4rem;
+  font-weight: bold;
+  color: var(--rose-satin);
+}
+
+.badge-projet {
+  background-color: var(--fond-blush);
+  color: var(--rose-chic);
+  border: 1px solid var(--bordure-rose);
+  padding: 5px 14px;
+  border-radius: 20px;
+  font-size: 0.82rem;
+  font-weight: 600;
+}
+
+.carte-projet h3 {
+  margin-bottom: 12px;
+}
+
+.carte-projet p {
+  font-size: 0.96rem;
+  margin-bottom: 18px;
+}
+
+.carte-projet:not(.projet-laureat) p {
+  color: var(--texte-secondaire);
+}
+
+.projet-bas {
+  padding-top: 14px;
+  border-top: 1px solid var(--fond-blush);
+}
+
+.detail-projet {
+  font-size: 0.86rem;
+  font-weight: 700;
+  color: var(--rose-chic);
+}
+
+/* --- Cadrages ciblés des portraits et photos --- */
+img[src*="luxopuncture.jpg"] {
+  object-position: center 30%;
+}
+
+img[src*="jci.jpg"],
+img[src*="soe-assana.jpg"],
+img[src*="soe-echanges.jpg"],
+img[src*="openlabs-trio.jpg"],
+img[src*="openlabs-culture.jpg"] {
+  object-position: center top;
+}
+
+img[src*="soe-groupe.jpg"] {
+  object-position: center 40%;
+}
+
+img[src*="uefc.jpg"],
+img[src*="uefc-portrait.jpg"],
+img[src*="uefc-rencontre.jpg"] {
+  object-position: center 18%;
+}
+
+img[src*="club-anglais.jpg"] {
+  object-position: center 82%;
+}
+
+img[src*="ambassadrice-caihong.jpg"],
+img[src*="caihong-contrat.jpg"],
+img[src*="speak-american-english.jpg"] {
+  object-position: center 15%;
+}
+
+img[src*="benin-legal-summit.jpg"] {
+  width: 100%;
+  height: auto;
+  max-height: 380px;
+  display: block;
+  object-fit: cover;
+  object-position: center 22%;
+}
+
+img[src*="modele-photo.jpg"] {
+  object-position: center 45%;
+}
+
+img[src*="modele-gala.jpg"],
+img[src*="modele-bureau.jpg"] {
+  object-position: center 12%;
+}
+
+img[src*="aventure-togo.jpg"] {
+  object-position: center 12%;
+}
+
+img[src*="aventure-ghana.jpg"],
+img[src*="aventure-paris.jpg"] {
+  object-position: center 15%;
+}
+
+img[src*="aventure-suisse.jpg"] {
+  object-position: center 35%;
+}
+
+/* --- Affichage complet sans rognage pour logos, bannières, flyers, montages et certificats --- */
+img[src*="oriling-banniere.jpg"],
+img[src*="ambassadrice-crystal.jpg"],
+img[src*="rotaract-flyer.jpg"],
+img[src*="logo-vihintoh.jpg"],
+img[src*="jci-fauteuil-blanc.jpg"],
+img[src*="terrain-don-sang.jpg"],
+img[src*="terrain-yello-care.jpg"],
+img[src*="terrain-16-jours-activisme.jpg"],
+.carte-certificat .cadre-media img {
+  aspect-ratio: auto;
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+  object-position: center;
+  background-color: var(--blanc);
+}
+
+img[src*="oriling-banniere.jpg"] {
+  max-height: none;
+  padding: 4px;
+}
+
+img[src*="ambassadrice-crystal.jpg"],
+img[src*="logo-vihintoh.jpg"] {
+  max-height: 220px;
+  padding: 12px;
+}
+
+img[src*="rotaract-flyer.jpg"],
+img[src*="jci-fauteuil-blanc.jpg"],
+img[src*="terrain-yello-care.jpg"],
+img[src*="terrain-16-jours-activisme.jpg"] {
+  max-height: 360px;
+  padding: 6px;
+}
+
+img[src*="terrain-don-sang.jpg"] {
+  max-height: 480px;
+  padding: 6px;
+}
+
+.carte-certificat .cadre-media img {
+  max-height: 180px;
+  padding: 4px;
+}
+
+/* --- Section Contact --- */
+.grille-contact {
+  display: grid;
+  grid-template-columns: 0.95fr 1.05fr;
+  gap: 28px;
+}
+
+.carte-coordonnees {
+  background: linear-gradient(155deg, var(--prune-profond) 0%, #561D35 100%);
+  color: var(--fond-creme-rose);
+  padding: 34px;
+  border-radius: 18px;
+  border-top: 4px solid var(--rose-clair);
+  box-shadow: var(--ombre-chic);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.carte-coordonnees h3 {
+  font-family: Georgia, serif;
+  font-size: 1.45rem;
+  color: var(--blanc);
+  margin-bottom: 24px;
+}
+
+.liste-contact {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  margin-bottom: 28px;
+}
+
+.liste-contact strong {
+  display: block;
+  font-size: 0.82rem;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: var(--rose-clair);
+  margin-bottom: 2px;
+}
+
+.liste-contact a,
+.liste-contact span {
+  color: var(--fond-creme-rose);
+  font-size: 0.95rem;
+  word-break: break-word;
+}
+
+.liste-contact a {
+  text-decoration: underline;
+}
+
+.bouton-clair {
+  background-color: var(--rose-clair);
+  color: var(--prune-profond);
+  border: none;
+  padding: 12px 20px;
+  border-radius: 8px;
+  font-weight: 700;
+  font-size: 0.94rem;
+  cursor: pointer;
+  transition: background-color 0.25s ease;
+}
+
+.bouton-clair:hover {
+  background-color: var(--fond-creme-rose);
+}
+
+.message-copie {
+  margin-top: 10px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--rose-clair);
+}
+
+/* Formulaire */
+.formulaire-contact {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  margin-top: 18px;
+}
+
+.champ-formulaire {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.champ-formulaire label {
+  font-weight: 600;
+  font-size: 0.9rem;
+  color: var(--prune-profond);
+}
+
+.champ-formulaire input,
+.champ-formulaire textarea {
+  width: 100%;
+  padding: 12px 14px;
+  border: 1px solid var(--bordure-rose);
+  border-radius: 8px;
+  font-family: inherit;
+  font-size: 0.95rem;
+  color: var(--prune-profond);
+  background-color: var(--fond-creme-rose);
+}
+
+.champ-formulaire input:focus,
+.champ-formulaire textarea:focus {
+  outline: 2px solid var(--rose-chic);
+  border-color: transparent;
+}
+
+.statut-formulaire {
+  font-size: 0.92rem;
+  font-weight: 600;
+  color: var(--rose-chic);
+}
+
+/* --- Pied de page --- */
+.pied-de-page {
+  background-color: #22101A;
+  color: var(--fond-blush);
+  padding: 40px 24px 26px;
+}
+
+.conteneur-footer {
+  max-width: 1140px;
+  margin: 0 auto 24px;
+  padding-bottom: 24px;
+  border-bottom: 1px solid rgba(242, 186, 201, 0.25);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.footer-marque strong {
+  display: block;
+  font-family: Georgia, serif;
+  color: var(--blanc);
+  font-size: 1.05rem;
+}
+
+.footer-marque span {
+  font-size: 0.88rem;
+  color: var(--rose-clair);
+}
+
+.footer-liens {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.footer-liens a {
+  color: var(--fond-creme-rose);
+  text-decoration: none;
+  font-size: 0.92rem;
+}
+
+.footer-liens a:hover {
+  color: var(--rose-clair);
+}
+
+.copyright {
+  max-width: 1140px;
+  margin: 0 auto;
+  font-size: 0.86rem;
+  color: var(--rose-clair);
+}
+
+/* --- Adaptation tablette et téléphone --- */
+@media (max-width: 960px) {
+  .carte-certificat {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 900px) {
+  .bandeau-univers {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .univers-item {
+    border-right: none;
+    border-bottom: 1px solid rgba(242, 186, 201, 0.25);
+    padding-bottom: 12px;
+  }
+
+  .univers-item:nth-last-child(-n+2) {
+    border-bottom: none;
+    padding-bottom: 0;
+  }
+
+  .grille-trois-colonnes,
+  .grille-media-triple,
+  .oriling-contenu {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 768px) {
+  .bouton-menu {
+    display: block;
+  }
+
+  .liens-menu {
+    display: none;
+    flex-direction: column;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 100%;
+    background-color: var(--fond-creme-rose);
+    border-bottom: 1px solid var(--bordure-rose);
+    padding: 20px 24px;
+    gap: 16px;
+  }
+
+  .liens-menu.actif {
+    display: flex;
+  }
+
+  .accueil {
+    padding: 36px 20px 40px;
+  }
+
+  .conteneur-accueil {
+    flex-direction: column-reverse;
+    gap: 32px;
+  }
+
+  .accueil-texte h1 {
+    font-size: 2rem;
+  }
+
+  .cadre-photo {
+    max-width: 260px;
+  }
+
+  .placeholder-portrait {
+    min-height: 260px;
+  }
+
+  .bandeau-univers,
+  .grille-deux-colonnes,
+  .grille-projets,
+  .grille-contact,
+  .grille-media-double {
+    grid-template-columns: 1fr;
+  }
+
+  .univers-item:nth-last-child(2) {
+    border-bottom: 1px solid rgba(242, 186, 201, 0.25);
+    padding-bottom: 12px;
+  }
+
+  .projet-vedette,
+  .projet-laureat {
+    grid-column: auto;
+  }
+
+  .section {
+    padding: 58px 20px;
+  }
+
+  .titre-section {
+    font-size: 1.8rem;
+  }
+
+  .carte,
+  .carte-coordonnees {
+    padding: 24px;
+  }
+
+  .cadre-media img {
+    max-height: 360px;
+  }
+
+  img[src*="terrain-don-sang.jpg"] {
+    max-height: 420px;
+  }
+}
+
+/* =====================================================================
+   Intégration finale des images : photos entières (sans rognage),
+   cadres adaptés au format de chaque image, aucun grand vide.
+   ===================================================================== */
+
+/* Photo de profil : format réel, sans découpe */
+.cadre-photo img {
+  aspect-ratio: auto;
+  height: auto;
+  object-fit: contain;
+}
+
+/* Toutes les photos gardent leur proportion d'origine */
+.cadre-media img {
+  aspect-ratio: auto;
+  width: 100%;
+  height: auto;
+  max-height: none;
+  object-fit: contain;
+  object-position: center;
+}
+
+/* Galeries : photos de même hauteur, largeur proportionnelle à leur format */
+.grille-media-double,
+.grille-media-triple {
+  display: flex;
+  gap: 12px;
+  align-items: flex-start;
+}
+
+.grille-media-double > .cadre-media,
+.grille-media-triple > .cadre-media {
+  flex: var(--r, 1) 1 0%;
+  min-width: 0;
+}
+
+.cadre-media:has(> img[src$="ambassadrice-caihong.jpg"]) { --r: 0.720; }
+.cadre-media:has(> img[src$="caihong-contrat.jpg"]) { --r: 0.750; }
+.cadre-media:has(> img[src$="club-anglais-bureau.jpg"]) { --r: 0.899; }
+.cadre-media:has(> img[src$="club-anglais.jpg"]) { --r: 0.633; }
+.cadre-media:has(> img[src$="crystal-diplomes-groupe.jpg"]) { --r: 1.637; }
+.cadre-media:has(> img[src$="crystal-diplomes-lancer.jpg"]) { --r: 1.024; }
+.cadre-media:has(> img[src$="jci-fauteuil-blanc.jpg"]) { --r: 1.282; }
+.cadre-media:has(> img[src$="jci.jpg"]) { --r: 0.733; }
+.cadre-media:has(> img[src$="labo.jpg"]) { --r: 0.766; }
+.cadre-media:has(> img[src$="openlabs-culture.jpg"]) { --r: 0.750; }
+.cadre-media:has(> img[src$="openlabs-trio.jpg"]) { --r: 1.000; }
+.cadre-media:has(> img[src$="soe-assana.jpg"]) { --r: 0.750; }
+.cadre-media:has(> img[src$="soe-echanges.jpg"]) { --r: 1.506; }
+.cadre-media:has(> img[src$="soe-groupe.jpg"]) { --r: 1.500; }
+.cadre-media:has(> img[src$="uefc-portrait.jpg"]) { --r: 0.667; }
+.cadre-media:has(> img[src$="uefc-rencontre.jpg"]) { --r: 1.249; }
+.cadre-media:has(> img[src$="uefc.jpg"]) { --r: 0.667; }
+
+/* Photo seule du laboratoire */
+.illustration-labo-solo {
+  display: block;
+}
+
+.illustration-labo-solo .cadre-media {
+  max-width: 380px;
+  margin: 0 auto;
+}
+
+/* Photo seule dans une carte à deux colonnes (Luxopuncture) */
+.carte-projet > div > .cadre-media.media-carte {
+  background-color: var(--fond-creme-rose);
+  text-align: center;
+}
+
+.carte-projet > div > .cadre-media.media-carte img[src*="luxopuncture.jpg"] {
+  width: auto;
+  max-width: 100%;
+  max-height: 280px;
+  margin: 0 auto;
+}
+
+/* Club d'anglais : galerie centrée pour équilibrer la carte voisine */
+.carte-projet .grille-media-double:has(img[src$="club-anglais.jpg"]) {
+  max-width: 410px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* Galerie OpenLabs : hauteur maîtrisée sur la carte pleine largeur */
+.media-laureat {
+  max-width: 760px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* Cartes pleine largeur : photo à gauche, texte à droite, centrés verticalement */
+.projet-large {
+  grid-column: 1 / -1;
+}
+
+.contenu-split {
+  display: flex;
+  align-items: center;
+  gap: 28px;
+  margin-bottom: 20px;
+}
+
+.contenu-split > .media-carte {
+  flex: 0 0 auto;
+  margin-bottom: 0;
+  max-width: 46%;
+}
+
+.contenu-split > .grille-media-double {
+  flex: 0 0 470px;
+  max-width: 48%;
+  gap: 12px;
+}
+
+.contenu-split .grille-media-double img {
+  width: 100%;
+  height: auto;
+}
+
+.contenu-split img {
+  width: auto;
+  height: 300px;
+  max-width: 100%;
+}
+
+.contenu-split img[src*="logo-vihintoh.jpg"] {
+  height: 190px;
+  padding: 10px;
+  background-color: var(--blanc);
+}
+
+.contenu-split img[src*="rotaract-flyer.jpg"] {
+  height: 310px;
+  padding: 0;
+}
+
+.contenu-split img[src*="speak-american-english.jpg"] {
+  height: 320px;
+}
+
+.texte-split {
+  flex: 1;
+  min-width: 0;
+}
+
+.texte-split p {
+  margin-bottom: 0;
+}
+
+/* Cartes larges avec visuel à gauche (Legal Summit, Modèle Photo) */
+.oriling-contenu.contenu-portrait {
+  grid-template-columns: auto 1fr;
+  align-items: center;
+}
+
+.oriling-contenu.contenu-portrait .oriling-visuel {
+  justify-self: start;
+}
+
+.oriling-contenu.contenu-portrait .oriling-visuel img {
+  width: auto;
+  height: 360px;
+  max-width: 100%;
+  max-height: none;
+  object-fit: contain;
+  display: block;
+}
+
+/* Aventures : quatre cartes, photos entières au format portrait */
+.grille-aventures {
+  grid-template-columns: repeat(4, 1fr);
+  gap: 18px;
+}
+
+.grille-aventures .carte-aventure {
+  padding: 14px;
+  gap: 12px;
+}
+
+.grille-aventures .aventure-contenu h4 {
+  font-size: 1.05rem;
+}
+
+.grille-aventures .aventure-contenu p {
+  font-size: 0.86rem;
+  line-height: 1.5;
+}
+
+/* Actions de terrain : cadres de même hauteur, visuel complet centré */
+.carte-terrain .cadre-media {
+  height: 380px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: var(--fond-creme-rose);
+}
+
+.carte-terrain .cadre-media img {
+  width: auto;
+  height: auto;
+  max-width: 100%;
+  max-height: 100%;
+  padding: 0;
+  background-color: transparent;
+}
+
+/* Certificats : vignettes plus lisibles, dernier certificat sur toute la largeur */
+.carte-certificat {
+  grid-template-columns: 200px 1fr;
+}
+
+.carte-certificat .cadre-media img {
+  max-height: none;
+  padding: 0;
+}
+
+.grille-deux-colonnes > .carte-certificat:last-child:nth-child(odd) {
+  grid-column: 1 / -1;
+}
+
+.grille-certificats-badges {
+  grid-template-columns: repeat(2, 1fr);
+}
+
+/* --- Adaptations écrans moyens et petits --- */
+@media (max-width: 1000px) {
+  .grille-aventures {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 900px) {
+  .oriling-contenu.contenu-portrait {
+    grid-template-columns: 1fr;
+  }
+
+  .oriling-contenu.contenu-portrait .oriling-visuel {
+    justify-self: center;
+  }
+
+  .oriling-contenu.contenu-portrait .oriling-visuel img {
+    height: auto;
+    max-height: 420px;
+  }
+}
+
+@media (max-width: 960px) {
+  .carte-certificat {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 768px) {
+  .projet-large {
+    grid-column: auto;
+  }
+
+  .contenu-split {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 16px;
+  }
+
+  .contenu-split > .media-carte {
+    max-width: 100%;
+    align-self: center;
+  }
+
+  .contenu-split > .grille-media-double {
+    align-self: stretch;
+  }
+
+  .contenu-split > .grille-media-double {
+    flex: 0 0 auto;
+    max-width: 100%;
+  }
+
+  .contenu-split img {
+    height: auto;
+    max-height: 420px;
+  }
+
+  .contenu-split .grille-media-double img {
+    max-height: none;
+  }
+
+  .grille-media-triple {
+    flex-direction: column;
+  }
+
+  .grille-media-triple > .cadre-media {
+    flex: none;
+    width: 100%;
+  }
+
+  .carte-terrain .cadre-media {
+    height: 340px;
+  }
+}
+
+@media (max-width: 560px) {
+  .grille-aventures {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* --- Ajouts : formation HLEMI et immersion commerciale 2016 --- */
+.cadre-media:has(> img[src$="formation-hlemi-participants.jpg"]) { --r: 1.333; }
+.cadre-media:has(> img[src$="formation-hlemi-formateur.jpg"]) { --r: 0.750; }
+
+.contenu-split > .grille-media-double:has(img[src$="formation-hlemi-participants.jpg"]) {
+  flex-basis: 540px;
+  max-width: 52%;
+}
+
+.texte-split p + p {
+  margin-top: 12px;
+}
+
+.frise-chronologique li p + p {
+  margin-top: 6px;
+}
+
+@media (max-width: 768px) {
+  .contenu-split > .grille-media-double:has(img[src$="formation-hlemi-participants.jpg"]) {
+    flex-basis: auto;
+    max-width: 100%;
+  }
+}
